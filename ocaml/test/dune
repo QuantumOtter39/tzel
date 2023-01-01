@@ -1,0 +1,26 @@
+(include_subdirs no)
+
+(test
+ (name test_main)
+ (modules test_main)
+ (libraries tzel alcotest hex mirage-crypto yojson))
+
+(test
+ (name test_interop)
+ (modules test_interop)
+ (libraries tzel alcotest hex yojson unix))
+
+(executable
+ (name test_vectors)
+ (modules test_vectors)
+ (libraries tzel alcotest hex yojson))
+
+(executable
+ (name gen_vectors)
+ (modules gen_vectors)
+ (libraries tzel hex yojson))
+
+(executable
+ (name gen_interop_scenario)
+ (modules gen_interop_scenario)
+ (libraries tzel hex yojson))
